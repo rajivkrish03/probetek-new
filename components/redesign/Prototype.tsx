@@ -71,6 +71,17 @@ export default function Prototype({ mode }: { mode: Mode }) {
           <div className={styles.heroVisual}><Image src="/probetek/home/ngi-grid-simulator.webp" alt="NGI N75500 regenerative grid simulator equipment" fill priority sizes="(max-width: 800px) 100vw, 52vw" style={{objectFit:'contain'}}/><div className={styles.imageLabel}><span>FEATURED TECHNOLOGY</span><strong>NGI N75500 Series</strong><small>Regenerative grid simulation</small></div><div className={styles.visualIndex}>PTK / 001</div></div>
         </section>
         <section className={styles.trustStrip}><div><strong>UAE-based</strong><span>Local engineering contact</span></div><div><strong>Specialist portfolio</strong><span>Research, testing & education</span></div><div><strong>Application-led</strong><span>Start with your test requirement</span></div></section>
+        <section className={styles.partnerStrip} aria-label="Technology partners">
+          <p className={styles.eyebrow}>TECHNOLOGY PARTNERS / EXISTING SITE BRAND ASSETS</p>
+          <div className={styles.partnerLogos}>
+            <div><Image src="/probetek/partners/ngi.webp" alt="NGI Technologies" width={112} height={48} /></div>
+            <div><Image src="/probetek/partners/pemodule.png" alt="PEModule" width={112} height={48} /></div>
+            <div><Image src="/probetek/partners/edibon.png" alt="EDIBON" width={112} height={48} /></div>
+            <div><Image src="/probetek/partners/ponovo.png" alt="PONOVO" width={112} height={48} /></div>
+            <div><Image src="/probetek/partners/sanwood.png" alt="Sanwood" width={112} height={48} /></div>
+            <div><Image src="/probetek/partners/clampco.png" alt="Clampco Sistemi" width={112} height={48} /></div>
+          </div>
+        </section>
         <section className={styles.section}>
           <div className={styles.sectionHead}><div><p className={styles.eyebrow}>FIND THE RIGHT SYSTEM</p><h2>Equipment for the work<br/>you need to do.</h2></div><Link className={styles.textLink} href="/redesign-preview/catalogue">View full catalogue ↗</Link></div>
           <div className={styles.categoryGrid}>{categories.map((c,i)=><Link href="/redesign-preview/catalogue" className={styles.categoryCard} key={c.name}><span className={styles.cardNo}>0{i+1} / {c.tag}</span><h3>{c.name}</h3><p>{c.count}</p><span className={styles.cardArrow}>↗</span></Link>)}</div>
