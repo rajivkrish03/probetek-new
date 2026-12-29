@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { searchCatalogueItems } from '../lib/catalogueSearch.js';
+import { searchCatalogueItems } from '../lib/catalogueSearch.mjs';
 
 const catalogue = [
   { name: 'N75500 Series', model: 'NGI N75500', aliases: 'N75500 regenerative grid simulator AC power source power amplifier', category: 'Power electronics', type: 'Regenerative grid simulator' },
