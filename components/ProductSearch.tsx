@@ -58,7 +58,7 @@ export default function ProductSearch() {
             // Check if individual products match in direct items
             if (category.items) {
                 category.items.forEach((item) => {
-                    if (item.name.toLowerCase().includes(lowerQuery)) {
+                    if ([item.name, item.model, ...(item.aliases ?? [])].filter(Boolean).join(' ').toLowerCase().includes(lowerQuery)) {
                         newResults.push({
                             type: 'product',
                             name: item.name,
