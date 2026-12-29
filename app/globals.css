@@ -88,3 +88,12 @@ html { scroll-behavior: smooth; scroll-padding-top: 112px; }
 
 .skipLink { position: fixed; top: 12px; left: 24px; z-index: 100; padding: 12px 16px; border-radius: 8px; background: #0b7467; color: white; transform: translateY(-200%); }
 .skipLink:focus { transform: translateY(0); }
+
+
+/* Probetek 2.0 isolated preview: suppress the legacy global site shell only on preview routes. */
+body:has(#main-content .site) > header,
+body:has(#main-content .site) > #main-content + footer,
+body:has(#main-content .site) > .skipLink,
+body:has(#main-content .site) > a[href*="wa.me"] {
+  display: none !important;
+}
