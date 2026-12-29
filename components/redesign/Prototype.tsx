@@ -9,12 +9,12 @@ import styles from './Prototype.module.css';
 
 type Mode = 'home' | 'catalogue' | 'product' | 'enquire';
 const categories = [
-  { name: 'Research & test', tag: 'POWER ELECTRONICS', count: 'Power supplies · Loads · Grid simulation', href: '/products/research-test-solutions' },
-  { name: 'Environmental testing', tag: 'RELIABILITY', count: 'Temperature · Humidity · Vibration', href: '/products/environmental-test-solutions' },
-  { name: 'Education & training', tag: 'LEARNING LABS', count: 'Engineering teaching systems', href: '/products/education-training' },
-  { name: 'Power systems', tag: 'GRID & PROTECTION', count: 'Relay · Protection · Substation testing', href: '/products/research-test-solutions' },
-  { name: 'Pilot plants', tag: 'PROCESS ENGINEERING', count: 'Applied process learning and research', href: '/products/pilot-plants' },
-  { name: 'Oil & gas', tag: 'INDUSTRIAL', count: 'Specialist hazardous-area equipment', href: '/products/oil-gas-industry' },
+  { name: 'Research & test', tag: 'POWER ELECTRONICS', count: 'Power supplies · Loads · Grid simulation', href: '/redesign-preview/catalogue' },
+  { name: 'Environmental testing', tag: 'RELIABILITY', count: 'Temperature · Humidity · Vibration', href: '/redesign-preview/catalogue' },
+  { name: 'Education & training', tag: 'LEARNING LABS', count: 'Engineering teaching systems', href: '/redesign-preview/catalogue' },
+  { name: 'Power systems', tag: 'GRID & PROTECTION', count: 'Relay · Protection · Substation testing', href: '/redesign-preview/catalogue' },
+  { name: 'Pilot plants', tag: 'PROCESS ENGINEERING', count: 'Applied process learning and research', href: '/redesign-preview/catalogue' },
+  { name: 'Oil & gas', tag: 'INDUSTRIAL', count: 'Specialist hazardous-area equipment', href: '/redesign-preview/catalogue' },
 ];
 const products = [
   { name: 'N75500 Series', model: 'NGI N75500', aliases: 'N75500 N75500 series regenerative grid simulator AC power source power amplifier', category: 'Power electronics', type: 'Regenerative grid simulator', href: '/redesign-preview/products/ngi-n75500', verified: true },
@@ -53,7 +53,7 @@ export default function Prototype({ mode }: { mode: Mode }) {
       <Link href="/redesign-preview" className={styles.brand} aria-label="Probetek preview home"><Image src="/probetek/logo.png" width={170} height={58} alt="Probetek Engineering" priority /></Link>
       <button className={styles.menuButton} onClick={() => setMenuOpen(!menuOpen)} aria-expanded={menuOpen} aria-label="Toggle navigation">☰</button>
       <nav className={menuOpen ? styles.navOpen : styles.nav} aria-label="Main navigation">
-        <Link href="/redesign-preview">Home</Link><Link href="/redesign-preview/catalogue">Equipment</Link><a href="/services">Services</a><a href="/about">About</a><a href="/contact">Contact</a>
+        <Link href="/redesign-preview">Home</Link><Link href="/redesign-preview/catalogue">Equipment</Link><Link href="/redesign-preview/solutions">Solutions</Link><Link href="/redesign-preview/services">Services</Link><Link href="/redesign-preview/company">About</Link><Link href="/redesign-preview/contact">Contact</Link>
         <Link className={styles.navCta} href="/redesign-preview/enquire">Talk to an engineer <span>↗</span></Link>
       </nav>
     </header>
@@ -129,7 +129,7 @@ export default function Prototype({ mode }: { mode: Mode }) {
       </form></div>
     </main>}
 
-    <footer className={styles.footer}><div className={styles.footerBrand}><Image src="/probetek/logo.png" width={145} height={50} alt="Probetek Engineering"/><p>Specialist technology.<br/>Practical engineering support.<br/>Here in the UAE.</p></div><div><strong>Explore</strong><Link href="/redesign-preview/catalogue">Equipment catalogue</Link><a href="/services">Engineering services</a><a href="/about">About Probetek</a></div><div><strong>Contact</strong><span>Abu Dhabi, UAE</span><a href="mailto:info@probetek.ae">info@probetek.ae</a><a href="tel:+971585823253">+971 58 582 3253</a></div><div className={styles.footerBottom}>© Probetek Engineering · Preview environment · Not connected to live enquiry processing</div></footer>
+    <footer className={styles.footer}><div className={styles.footerBrand}><Image src="/probetek/logo.png" width={145} height={50} alt="Probetek Engineering"/><p>Specialist technology.<br/>Practical engineering support.<br/>Here in the UAE.</p></div><div><strong>Explore</strong><Link href="/redesign-preview/catalogue">Equipment catalogue</Link><Link href="/redesign-preview/services">Engineering services</Link><Link href="/redesign-preview/company">About Probetek</Link></div><div><strong>Contact</strong><span>Abu Dhabi, UAE</span><a href="mailto:info@probetek.ae">info@probetek.ae</a><a href="tel:+971585823253">+971 58 582 3253</a></div><div className={styles.footerBottom}>© Probetek Engineering · Preview environment · Not connected to live enquiry processing</div></footer>
     <a className={styles.floating} href="https://wa.me/971585823253" target="_blank" rel="noopener noreferrer" aria-label="Contact Probetek on WhatsApp">↗</a>
   </div>;
 }
