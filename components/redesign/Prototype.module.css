@@ -2,3 +2,5 @@
 .honeypot{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important}.privacyCopy{font-size:11px;line-height:1.6;color:var(--muted)}.privacyCopy a{color:var(--teal);text-decoration:underline}
 
 .partnerStrip{background:#fff;padding:28px clamp(24px,7vw,100px);border-bottom:1px solid var(--line)}.partnerStrip .eyebrow{margin-bottom:18px}.partnerLogos{display:grid;grid-template-columns:repeat(6,1fr);gap:24px;align-items:center}.partnerLogos div{height:58px;display:grid;place-items:center;filter:grayscale(1);opacity:.76}.partnerLogos img{object-fit:contain;max-width:100%;max-height:48px}.partnerLogos div:hover{filter:none;opacity:1}@media(max-width:560px){.partnerLogos{grid-template-columns:repeat(3,1fr);gap:15px}.partnerLogos div{height:48px}.partnerStrip{padding:25px 22px}}
+
+:global(body:has([class*="Prototype_site"]) > header),:global(body:has([class*="Prototype_site"]) > footer),:global(body:has([class*="Prototype_site"]) > a[href*="wa.me"]){display:none!important;}
