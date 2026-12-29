@@ -91,9 +91,9 @@ html { scroll-behavior: smooth; scroll-padding-top: 112px; }
 
 
 /* Probetek 2.0 isolated preview: suppress the legacy global site shell only on preview routes. */
-body:has(#main-content .site) > header,
-body:has(#main-content .site) > #main-content + footer,
-body:has(#main-content .site) > .skipLink,
-body:has(#main-content .site) > a[href*="wa.me"] {
+body:has(#main-content [class*="_site"]) > header,
+body:has(#main-content [class*="_site"]) > footer,
+body:has(#main-content [class*="_site"]) > .skipLink,
+body:has(#main-content [class*="_site"]) > a[href*="wa.me"] {
   display: none !important;
 }
