@@ -4,7 +4,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { useEffect, useMemo, useState } from 'react';
 import type { FormEvent } from 'react';
-import { searchCatalogueItems } from '@/lib/catalogueSearch';
+import { searchCatalogueItems } from '@/lib/catalogueSearch.mjs';
 import styles from './Prototype.module.css';
 
 type Mode = 'home' | 'catalogue' | 'product' | 'enquire';
