@@ -2,7 +2,9 @@
 
 import Link from 'next/link';
 import Image from 'next/image';
-import { FormEvent, useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
+import type { FormEvent } from 'react';
+import { searchCatalogueItems } from '@/lib/catalogueSearch';
 import styles from './Prototype.module.css';
 
 type Mode = 'home' | 'catalogue' | 'product' | 'enquire';
@@ -38,12 +40,7 @@ export default function Prototype({ mode }: { mode: Mode }) {
     }
   }, [mode]);
 
-  const filtered = useMemo(() => products.filter(item => {
-    const text = [item.name, item.model, item.aliases, item.category, item.type].join(' ').toLowerCase();
-    const matchesText = text.includes(query.trim().toLowerCase());
-    const matchesCategory = category === 'All equipment' || item.category === category;
-    return matchesText && matchesCategory;
-  }), [query, category]);
+  const filtered = useMemo(() => searchCatalogueItems(products, query, category), [query, category]);
 
   function submitDemo(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
